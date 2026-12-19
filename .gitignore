@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+dist/
+build/
+*.spec
+*.bin
+*.tmp
+*.key
+*.log
+*.backup
+*.rsc
+*.pem
+*.pyc
+*.zip
+*.exe
+.env*
